@@ -27,7 +27,7 @@ SSID = "SM-A356W6589"  # Hotspot SSID fallback
 CONFIG_DIR = Path.home() / ".config" / "termux-admin"
 CONFIG_FILE = CONFIG_DIR / "connection.json"
 PASSWORD_FILE = CONFIG_DIR / "wifi_password"
-MOUNT_POINT = Path.home() / "secret-server" / "android_mnt"
+MOUNT_POINT = Path.home() / "android_mnt"
 PID_FILE = Path("/tmp/ssh_admin_connection.pid")
 
 # --- State ---
